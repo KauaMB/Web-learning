@@ -1,0 +1,121 @@
+.price {
+  color: rgb(0, 118, 0);
+  font-weight: bold;
+}
+
+.add {
+  background-color: rgb(255, 216, 20);
+  border: none;
+  height: 30px;
+  width: 110px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.5s,
+  opacity 0.5s;
+}
+
+.add:hover {
+  background-color: rgb(151, 134, 48);
+}
+
+.add:active {
+  opacity: 0.7;
+}    
+
+.buy {
+  background-color: rgb(255, 164, 28);
+  border: none;
+  height: 30px;
+  width: 110px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background-color 0.5s,
+  opacity 0.5s;
+}
+
+.buy:hover {
+  background-color: rgb(196, 129, 29);
+}
+
+.buy:active {
+  opacity: 0.7;
+}
+
+.amazon {
+  color: rgb(0, 113, 133);
+  transition: color 0.5s;
+}
+
+.amazon:hover {
+  color: rgb(255, 164, 28);
+}
+
+.buttons {
+  background-color: rgb(2, 48, 32);
+  color: rgb(255, 255, 255);
+  border-style: solid;
+  border-color: black;
+  border-width: 2px;
+  border-radius: 3px;
+  height: 30px;
+  width: 110px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.3s;
+  margin-right: 10px;
+}
+
+.buttons:hover {
+  opacity: 0.7;
+}
+
+  .buttons:active {
+    opacity: 0.5;
+  }
+
+  .challenge {
+    background-color: rgb(255, 0, 0);
+    color: rgb(255, 255, 255);
+    margin-top: 10px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    border-style: solid;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.3s;
+  }
+
+  .challenge:hover {
+    opacity: 0.6;
+  }
+
+  .challenge:active {
+    opacity: 0.4;
+  }
+
+  .text {
+    background-color: rgb(193, 218, 223);
+    color: rgb(0, 113, 133);
+    border-color: rgb(0, 113, 133);
+    border-style: solid;
+    border-radius: 4px;
+    font-weight: bold;
+    font-family: Arial;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 10px;
+    transition: background-color 0.15s, 
+    color 0.15s;
+  }
+
+  .text:hover {
+     background-color: rgb(0, 113, 133);
+     color: rgb(193, 218, 223);
+  }
+
+  .text:active {
+    opacity: 0.7;
+  }

@@ -1,0 +1,84 @@
+p {
+  font-family: arial;
+}
+
+.container {
+  padding-bottom: 20px;
+  padding-top: 6px;
+  padding-left: 10px;
+  padding-right: 10px;
+
+  border-radius: 4px;
+
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.4);
+
+  width: 360px;
+
+  margin: 0;
+
+  background-color: white;
+}
+
+.container-flex {
+  display: flex;
+  flex-direction: row;
+
+  align-items: center;
+
+  margin-top: 10px;
+
+}
+
+.lil-text {
+  font-size: 12px;
+
+  color: rgb(153, 148, 148);
+}
+
+.profile-picture {
+  width: 45px;
+  height: 45px;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 25px;
+}
+
+.text-information {
+  margin-left: 15px;
+}
+
+.title-flex {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  height: 20px;
+}
+
+.title {
+  margin: 0;
+
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.subtitle {
+  margin: 0;
+
+  font-weight: bold;
+  font-size: 15px;
+
+  margin-bottom: 2px;
+
+}
+
+.content {
+  margin: 0;
+
+  font-size: 14px;
+
+  color: rgb(153, 148, 148);
+}

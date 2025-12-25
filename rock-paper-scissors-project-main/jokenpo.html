@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="jokenpo.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <title>Rock paper scissors</title>
+</head>
+
+<body>
+
+  <div class="game">
+
+    <p class="text">
+      ROCK PAPER SCISSORS
+    </p>
+
+    <div class="entire-game">
+
+      <div class="player-move-div">
+
+        <button class="movement-image">
+          <img class="player-movement-image" src="" alt="">
+        </button>
+
+        <p class="js-player-movement-text"></p>
+
+      </div>
+
+      <div class="choices">
+
+        <button class="button autoplay" onclick="handleButtonTextChange()">
+          Autoplay
+        </button>
+
+        <button class="button" onclick="gameResult('rock'); playerMoveImage('rock');">
+          Rock <img class="button-image" src="images/rock-emoji.png">
+        </button>
+
+        <button class="button" onclick="gameResult('paper'); playerMoveImage('paper');">
+          Paper <img class="button-image" src="images/paper-emoji.png">
+        </button>
+
+        <button class="button" onclick="gameResult('scissors'); playerMoveImage('scissors');">
+          Scissors <img class="button-image" src="images/scissors-emoji.png">
+        </button>
+
+        <button class="button" onclick="
+          score.wins = 0;
+          score.losses = 0;
+          score.ties = 0;
+          localStorage.removeItem('score')
+          updateGameScore()">
+          Reset Score
+        </button>
+
+      </div>
+
+      <div class="computer-move-div">
+
+        <button class="movement-image">
+          <img class="computer-movement-image" src="" alt="">
+        </button>
+
+        <p class="js-computer-movement-text"></p>
+
+      </div>
+
+    </div>
+
+    <p class="js-result"></p>
+
+    <p class="js-score"></p>
+
+
+  </div>
+
+  <script src="jokenpo.js"></script>
+
+</body>
+
+</html>

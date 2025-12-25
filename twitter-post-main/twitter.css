@@ -1,0 +1,91 @@
+div {
+  font-family: Arial;
+}
+
+.container {
+  display: flex;
+
+  width: 375px;
+}
+
+.left-side {
+  margin-right: 10px;
+}
+
+
+.profile-picture {
+  height: 45px;
+  width: 45px;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 25px;
+}
+
+.name-atsign {
+  font-size: 14px;
+
+  margin-bottom: 5px;
+}
+
+.name {
+  font-weight: bold;
+}
+
+.atsign {
+  color: rgb(128, 128, 128);
+}
+
+.text {
+  font-size: 15px;
+
+  margin-top: 0;
+}
+
+.link-container {
+  display: flex;
+  align-items: center;
+
+  font-size: 15px;
+  
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(231, 231, 231);
+  border-radius: 15px;
+}
+
+.link-container p {
+  font-size: 14px;
+}
+
+.link-left-side {
+  background-color: rgb(231, 231, 231);
+
+  height: 80px;
+  width: 80px;
+
+  border-radius: 15px;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+
+  margin-right: 10px;
+}
+
+.link-right-side {
+  flex: 1;
+}
+
+.youtube {
+  color: rgb(128, 128, 128);
+
+  margin-top: 0;
+  margin-bottom: 3px;
+}
+
+.youtube-title {
+  margin-top: 0;
+  margin-bottom: 0;
+
+  line-height: 18px;
+}
